@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS ecommerce_db;
+USE ecommerce_db;
+
+CREATE TABLE shipments (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    tracking_number VARCHAR(50) NOT NULL UNIQUE,
+    status VARCHAR(50) DEFAULT 'PREPARING'
+);
